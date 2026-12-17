@@ -1,0 +1,13 @@
+test_boundaries (test_skillbridge.SkillBridgeTests.test_boundaries) ... ok
+test_demo_upgrade (test_skillbridge.SkillBridgeTests.test_demo_upgrade) ... ok
+test_exports (test_skillbridge.SkillBridgeTests.test_exports) ... ok
+test_personalized_accounts (test_skillbridge.SkillBridgeTests.test_personalized_accounts) ... ok
+test_seed_scope (test_skillbridge.SkillBridgeTests.test_seed_scope) ... ok
+test_workflow (test_skillbridge.SkillBridgeTests.test_workflow) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.372s
+
+OK
+JavaScript syntax check: passed.
+Browser navigation was blocked by the authoring environment; updated dashboard screenshots are not included.
